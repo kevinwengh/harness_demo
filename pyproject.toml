@@ -1,0 +1,14 @@
+[project]
+name = "agent-harness-reference"
+version = "0.1.0"
+description = "Reference implementation of a local agent harness"
+requires-python = ">=3.11"
+dependencies = ["PyYAML==6.0.3"]
+
+[project.optional-dependencies]
+openai = ["openai"]
+anthropic = ["anthropic"]
+providers = ["openai", "anthropic"]
+
+[tool.unittest]
+start-directory = "tests"
